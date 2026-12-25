@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07110c">
+<title>Fruit Zone | Blox Fruits Shop</title>
+<style>
+:root{--bg:#070d09;--panel:#101b14;--panel2:#14251a;--line:#284432;--green:#8cff3d;--green2:#35d66b;--text:#efffed;--muted:#a5bba9;--gold:#e8f58a;--danger:#ff7777}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#174b28 0,transparent 36%),var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#07110cf2;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}.nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:16px}.logo{font-size:21px;font-weight:1000;letter-spacing:1px}.logo span,.green{color:var(--green)}nav{display:flex;gap:20px;color:var(--muted);font-size:14px}nav a:hover{color:var(--green)}.btn{border:0;display:inline-flex;justify-content:center;align-items:center;gap:8px;background:linear-gradient(120deg,var(--green),var(--green2));color:#07110b;padding:12px 18px;border-radius:11px;font-weight:900;cursor:pointer;box-shadow:0 0 22px #65ff4930}.btn:hover{filter:brightness(1.08);transform:translateY(-1px)}.btn.alt{background:#18291d;color:var(--text);border:1px solid var(--line);box-shadow:none}.btn.danger{background:#401d1d;color:#ffdede;box-shadow:none}.btn.small{padding:8px 12px;font-size:13px}.hero{padding:75px 0 54px;display:grid;grid-template-columns:1.15fr .85fr;gap:35px;align-items:center}.eyebrow{color:var(--green);font-size:12px;font-weight:900;letter-spacing:2px}.hero h1{font-size:clamp(40px,6vw,70px);line-height:.99;margin:15px 0}.hero h1 span{color:var(--green);text-shadow:0 0 28px #8cff3d40}.hero p,.muted{color:var(--muted);line-height:1.7}.hero-art{height:320px;border:1px solid #386543;border-radius:25px;background:radial-gradient(circle at 50% 45%,#285c32,#102318 55%,#0a130d);display:grid;place-items:center;position:relative;overflow:hidden}.fruit-orb{width:190px;height:190px;border-radius:42% 58% 52% 48%;background:radial-gradient(circle at 32% 28%,#f0ffb8,#8cff3d 38%,#259b43 75%);box-shadow:0 0 85px #70ff3c70;display:grid;place-items:center;font-size:86px;transform:rotate(-12deg)}.float{position:absolute;background:#09140de8;border:1px solid #5a8d5b;border-radius:10px;padding:9px 13px;font-size:12px;font-weight:900}.float.a{top:22px;left:20px}.float.b{bottom:22px;right:20px}.stats{display:flex;gap:28px;margin-top:26px}.stats b{display:block;font-size:22px;color:var(--green)}.stats small{color:var(--muted)}section{padding:43px 0;scroll-margin-top:78px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:22px}.section-head h2{font-size:29px;margin:7px 0}.section-head p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card,.panel{background:linear-gradient(150deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:17px;padding:19px}.card{transition:.2s}.card:hover{transform:translateY(-4px);border-color:#83ed65}.fruit-icon{height:112px;border-radius:13px;background:radial-gradient(circle,#244d2c,#14251a);display:grid;place-items:center;font-size:57px;margin-bottom:15px}.card h3{margin:0 0 8px}.card p{color:var(--muted);font-size:14px;line-height:1.55;min-height:40px}.price{font-size:19px;color:var(--green);font-weight:1000;margin:13px 0}.card .btn{width:100%}.pill{display:inline-block;color:var(--green);background:#24422b;border:1px solid #3a6942;border-radius:30px;padding:5px 9px;font-size:11px;font-weight:800}.notice{border:1px solid #4b693c;background:#172719;padding:15px 17px;border-radius:13px;color:#d9f4ce;line-height:1.6;margin-top:20px}.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}.field{display:grid;gap:7px;margin:10px 0}.field label{font-size:13px;color:var(--muted);font-weight:700}.field input,.field select,.field textarea{width:100%;background:#09130d;border:1px solid var(--line);color:var(--text);border-radius:10px;padding:11px;outline:none}.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--green)}.row{display:flex;align-items:center;justify-content:space-between;gap:12px}.cart-line,.order-line{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center}.cart-line:last-child,.order-line:last-child{border:0}.qty{display:flex;align-items:center;gap:8px}.qty button{background:#1e3524;color:var(--green);border:1px solid var(--line);border-radius:7px;width:27px;height:27px;cursor:pointer}.total{font-size:20px;font-weight:1000;color:var(--green);padding:14px 0}.empty{color:var(--muted);padding:18px 0}.review{margin-bottom:12px}.stars{color:#d9f66c;letter-spacing:2px}.admin-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.hidden{display:none!important}footer{border-top:1px solid var(--line);padding:28px 0;color:#819887;font-size:13px;margin-top:38px}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#d9ffd0;color:#07110b;padding:12px 18px;border-radius:10px;font-weight:800;z-index:30;box-shadow:0 8px 30px #0008}
+@media(max-width:760px){nav{display:none}.hero{grid-template-columns:1fr;padding-top:48px}.hero-art{height:245px}.grid,.two,.admin-grid{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column}.stats{gap:16px}.nav>.btn{padding:10px 12px;font-size:12px}}
+</style></head>
+<body>
+<header><div class="wrap nav"><a class="logo" href="#home">FRUIT<span>ZONE</span></a><nav><a href="#fruits">Trái cây</a><a href="#cart">Giỏ hàng</a><a href="#orders">Đơn hàng</a><a href="#reviews">Đánh giá</a><a href="#admin">Quản trị</a></nav><a class="btn" href="#cart">🛒 Giỏ hàng <span id="cartCount">0</span></a></div></header>
+<main class="wrap" id="home">
+<div class="hero"><div><div class="eyebrow">BLOX FRUITS • FAN-MADE GAME SHOP</div><h1>SĂN TRÁI XỊN<br><span>CHƠI CỰC CHẤT</span></h1><p>Chào mừng đến với Fruit Zone! Khám phá danh mục trái cây, thêm vào giỏ và gửi yêu cầu đặt đơn ngay trên website.</p><a class="btn" href="#fruits">Khám phá cửa hàng</a> <a class="btn alt" href="#services">Dịch vụ shop</a><div class="stats"><div><b>24/7</b><small>Nhận yêu cầu</small></div><div><b>NEON</b><small>Giao diện mới</small></div><div><b>EZ</b><small>Đặt đơn tiện lợi</small></div></div></div><div class="hero-art"><span class="float a">⚡ FRUIT ZONE</span><div class="fruit-orb">🍈</div><span class="float b">LEVEL UP YOUR GAME</span></div></div>
+<section id="fruits"><div class="section-head"><div><div class="eyebrow">FRUIT COLLECTION</div><h2>Bảng giá trái cây</h2><p>Giá mẫu có thể chỉnh trong mục quản trị shop.</p></div><span class="pill">CẬP NHẬT TẠI SHOP</span></div><div class="grid" id="fruitGrid"></div></section>
+<section id="services"><div class="section-head"><div><div class="eyebrow">SHOP SERVICES</div><h2>Dịch vụ hỗ trợ</h2><p>Tham khảo dịch vụ và trao đổi rõ điều kiện trước khi đặt.</p></div></div><div class="grid">
+<article class="card"><div class="fruit-icon">⚔️</div><h3>Cày cấp / nhiệm vụ</h3><p>Trao đổi mục tiêu và phạm vi hỗ trợ trước khi xác nhận.</p><div class="price">Báo giá theo yêu cầu</div></article>
+<article class="card"><div class="fruit-icon">🏴‍☠️</div><h3>Hỗ trợ săn vật phẩm</h3><p>Thống nhất vật phẩm cần tìm và thời gian dự kiến.</p><div class="price">Báo giá theo yêu cầu</div></article>
+<article class="card"><div class="fruit-icon">🍀</div><h3>Tư vấn trái / build</h3><p>Gợi ý cách lựa chọn trái và phát triển nhân vật.</p><div class="price">Liên hệ shop</div></article>
+</div><div class="notice">🔐 Không cung cấp mật khẩu, mã OTP hoặc thông tin đăng nhập Roblox. Website này chỉ là bản demo giao diện; hãy tuân thủ điều khoản Roblox và quy định trong game.</div></section>
+<section id="cart"><div class="section-head"><div><div class="eyebrow">YOUR CART</div><h2>Giỏ hàng & đặt đơn</h2><p>Thêm trái cây vào giỏ rồi điền thông tin để tạo đơn thử nghiệm.</p></div></div><div class="two"><div class="panel"><h3>🛒 Sản phẩm đã chọn</h3><div id="cartItems" class="empty">Giỏ hàng đang trống.</div><div class="row"><span>Tổng cộng</span><span class="total" id="cartTotal">0 đ</span></div><button class="btn alt small" onclick="clearCart()">Xóa giỏ hàng</button></div><div class="panel"><h3>📝 Thông tin đặt đơn</h3><form id="checkoutForm"><div class="field"><label for="customer">Tên hiển thị / biệt danh</label><input id="customer" required maxlength="40" placeholder="Tên của bạn"></div><div class="field"><label for="contactInfo">Thông tin liên hệ (Discord/Zalo)</label><input id="contactInfo" required maxlength="80" placeholder="Tên hoặc ID liên hệ"></div><div class="field"><label for="note">Ghi chú</label><textarea id="note" rows="3" maxlength="300" placeholder="Yêu cầu thêm (không nhập mật khẩu/OTP)"></textarea></div><button class="btn" type="submit">Tạo đơn hàng</button><p class="muted" style="font-size:12px">Đơn chỉ được lưu trên trình duyệt hiện tại, chưa gửi tới shop nếu chưa kết nối máy chủ.</p></form></div></div></section>
+<section id="orders"><div class="section-head"><div><div class="eyebrow">ORDER TRACKER</div><h2>Lịch sử đơn hàng</h2><p>Các đơn tạo trên thiết bị/trình duyệt này.</p></div><button class="btn alt small" onclick="renderOrders()">Làm mới</button></div><div class="panel" id="orderHistory"><div class="empty">Chưa có đơn hàng nào.</div></div></section>
+<section id="reviews"><div class="section-head"><div><div class="eyebrow">COMMUNITY FEEDBACK</div><h2>Đánh giá khách hàng</h2><p>Chia sẻ nhận xét về trải nghiệm tại Fruit Zone.</p></div></div><div class="two"><div class="panel"><h3>Gửi đánh giá</h3><form id="reviewForm"><div class="field"><label for="reviewName">Tên hiển thị</label><input id="reviewName" required maxlength="40" placeholder="Biệt danh"></div><div class="field"><label for="rating">Số sao</label><select id="rating"><option value="5">★★★★★ - Tuyệt vời</option><option value="4">★★★★☆ - Tốt</option><option value="3">★★★☆☆ - Bình thường</option><option value="2">★★☆☆☆ - Chưa tốt</option><option value="1">★☆☆☆☆ - Cần cải thiện</option></select></div><div class="field"><label for="reviewText">Nội dung</label><textarea id="reviewText" required maxlength="250" rows="3" placeholder="Viết cảm nhận của bạn..."></textarea></div><button class="btn" type="submit">Gửi đánh giá</button></form></div><div class="panel"><h3>Khách hàng nói gì?</h3><div id="reviewList"><div class="empty">Chưa có đánh giá. Hãy là người đầu tiên!</div></div></div></div></section>
+<section id="admin"><div class="section-head"><div><div class="eyebrow">SHOP CONTROL</div><h2>Trang quản trị shop</h2><p>Quản lý bảng giá và xem đơn hàng demo ngay trên thiết bị.</p></div><span class="pill">LOCAL DEMO</span></div><div class="notice">Lưu ý: Đây là trang quản trị mẫu chạy ở trình duyệt, không có đăng nhập bảo mật hay đồng bộ nhiều thiết bị. Không dùng để lưu dữ liệu nhạy cảm.</div><div class="admin-grid" style="margin-top:18px"><div class="panel"><h3>✏️ Chỉnh bảng giá</h3><form id="priceForm"><div class="field"><label for="fruitSelect">Chọn trái</label><select id="fruitSelect"></select></div><div class="field"><label for="newPrice">Giá mới (VNĐ)</label><input id="newPrice" type="number" min="0" step="1000" required></div><div class="field"><label for="newStock">Trạng thái</label><select id="newStock"><option value="Còn hàng">Còn hàng</option><option value="Tạm hết">Tạm hết</option><option value="Liên hệ">Liên hệ</option></select></div><button class="btn" type="submit">Lưu thay đổi</button></form></div><div class="panel"><h3>📦 Quản lý đơn hàng</h3><p class="muted">Đánh dấu đơn đã xử lý để cập nhật trạng thái trong lịch sử.</p><div id="adminOrders" class="empty">Chưa có đơn hàng.</div></div></div></section>
+<section id="contact"><div class="panel row" style="flex-wrap:wrap;padding:25px"><div><div class="eyebrow">CONTACT THE SHOP</div><h2>Muốn hỏi thêm?</h2><p class="muted">Thêm link Zalo/Discord của shop tại phần liên hệ này trước khi đăng website.</p></div><a class="btn" href="https://zalo.me/" target="_blank" rel="noopener">Mở Zalo</a></div></section>
+</main><footer><div class="wrap">© 2026 Fruit Zone. Fan-made shop page, không thuộc hoặc được Roblox/Blox Fruits bảo trợ. Giá và mặt hàng là dữ liệu mẫu do chủ shop tự cập nhật.</div></footer>
+<div id="toast" class="toast hidden" role="status"></div>
+<script>
+const initialFruits=[
+{id:'dragon',name:'Dragon',emoji:'🐉',desc:'Trái hệ Beast được nhiều người chơi quan tâm.',price:150000,stock:'Còn hàng'},
+{id:'kitsune',name:'Kitsune',emoji:'🦊',desc:'Lựa chọn nổi bật dành cho người thích khám phá.',price:120000,stock:'Còn hàng'},
+{id:'leopard',name:'Leopard',emoji:'🐆',desc:'Tham khảo tình trạng và mức giá mới nhất.',price:95000,stock:'Liên hệ'},
+{id:'dough',name:'Dough',emoji:'🍩',desc:'Trái được yêu thích với nhiều lối chơi.',price:75000,stock:'Còn hàng'},
+{id:'venom',name:'Venom',emoji:'☠️',desc:'Một lựa chọn thú vị cho hành trình săn boss.',price:60000,stock:'Tạm hết'},
+{id:'spirit',name:'Spirit',emoji:'👻',desc:'Tham khảo shop để biết thêm thông tin.',price:55000,stock:'Còn hàng'}
+];
+const get=(k,d)=>{try{return JSON.parse(localStorage.getItem('fz_'+k))??d}catch{return d}};
+const set=(k,v)=>localStorage.setItem('fz_'+k,JSON.stringify(v));
+let fruits=get('fruits',initialFruits),cart=get('cart',[]),orders=get('orders',[]),reviews=get('reviews',[]);
+const money=n=>Number(n).toLocaleString('vi-VN')+' đ';
+function toast(t){const el=document.getElementById('toast');el.textContent=t;el.classList.remove('hidden');setTimeout(()=>el.classList.add('hidden'),2200)}
+function renderFruits(){document.getElementById('fruitGrid').innerHTML=fruits.map(f=>`<article class="card"><div class="fruit-icon">${f.emoji}</div><span class="pill">${f.stock}</span><h3>${f.name}</h3><p>${f.desc}</p><div class="price">${f.price?money(f.price):'Liên hệ'}</div><button class="btn" ${f.stock==='Tạm hết'?'disabled':''} onclick="addCart('${f.id}')">${f.stock==='Tạm hết'?'Tạm hết hàng':'＋ Thêm vào giỏ'}</button></article>`).join('');document.getElementById('fruitSelect').innerHTML=fruits.map(f=>`<option value="${f.id}">${f.name}</option>`).join('');syncPriceInput()}
+function addCart(id){const f=fruits.find(x=>x.id===id);if(!f||f.stock==='Tạm hết'){toast('Sản phẩm hiện tạm hết');return}let item=cart.find(x=>x.id===id);if(item)item.qty++;else cart.push({id,qty:1});set('cart',cart);renderCart();toast('Đã thêm '+f.name+' vào giỏ')}
+function changeQty(id,delta){let i=cart.find(x=>x.id===id);if(i){i.qty+=delta;if(i.qty<=0)cart=cart.filter(x=>x.id!==id)}set('cart',cart);renderCart()}
+function clearCart(){cart=[];set('cart',cart);renderCart()}
+function renderCart(){let total=0;document.getElementById('cartCount').textContent=cart.reduce((s,x)=>s+x.qty,0);const box=document.getElementById('cartItems');if(!cart.length){box.innerHTML='<div class="empty">Giỏ hàng đang trống.</div>'}else{box.innerHTML=cart.map(i=>{let f=fruits.find(x=>x.id===i.id);if(!f)return '';total+=f.price*i.qty;return `<div class="cart-line"><div><b>${f.emoji} ${f.name}</b><div class="muted">${money(f.price)} / trái</div></div><div class="qty"><button onclick="changeQty('${f.id}',-1)">−</button><b>${i.qty}</b><button onclick="changeQty('${f.id}',1)">+</button></div></div>`}).join('')}document.getElementById('cartTotal').textContent=money(total)}
+document.getElementById('checkoutForm').addEventListener('submit',e=>{e.preventDefault();if(!cart.length){toast('Hãy thêm sản phẩm vào giỏ trước');return}const items=cart.map(i=>{const f=fruits.find(x=>x.id===i.id);return {name:f.name,qty:i.qty,price:f.price}});const total=items.reduce((s,x)=>s+x.qty*x.price,0);const order={id:'FZ'+Date.now().toString().slice(-8),date:new Date().toLocaleString('vi-VN'),customer:document.getElementById('customer').value.trim(),contact:document.getElementById('contactInfo').value.trim(),note:document.getElementById('note').value.trim(),items,total,status:'Mới tạo'};orders.unshift(order);set('orders',orders);clearCart();e.target.reset();renderOrders();renderAdminOrders();toast('Đã tạo đơn '+order.id);document.getElementById('orders').scrollIntoView()});
+function renderOrders(){const el=document.getElementById('orderHistory');el.innerHTML=orders.length?orders.map(o=>`<div class="order-line"><div><b>${o.id} · ${o.customer}</b><div class="muted">${o.date} · ${o.items.map(i=>i.name+' ×'+i.qty).join(', ')}</div><div class="muted">Liên hệ: ${o.contact} · ${o.note||'Không có ghi chú'}</div></div><div style="text-align:right"><b class="green">${money(o.total)}</b><div class="pill">${o.status}</div></div></div>`).join(''):'<div class="empty">Chưa có đơn hàng nào.</div>'}
+function renderAdminOrders(){const el=document.getElementById('adminOrders');el.innerHTML=orders.length?orders.map(o=>`<div class="order-line"><div><b>${o.id}</b><div class="muted">${o.customer} · ${money(o.total)}</div></div><button class="btn small alt" onclick="completeOrder('${o.id}')">${o.status==='Đã xử lý'?'Đã xong':'Đánh dấu xong'}</button></div>`).join(''):'<div class="empty">Chưa có đơn hàng.</div>'}
+function completeOrder(id){const o=orders.find(x=>x.id===id);if(o){o.status='Đã xử lý';set('orders',orders);renderOrders();renderAdminOrders();toast('Đã cập nhật trạng thái đơn')}}
+function syncPriceInput(){const f=fruits.find(x=>x.id===document.getElementById('fruitSelect').value)||fruits[0];if(f){document.getElementById('newPrice').value=f.price;document.getElementById('newStock').value=f.stock}}
+document.getElementById('fruitSelect').addEventListener('change',syncPriceInput);
+document.getElementById('priceForm').addEventListener('submit',e=>{e.preventDefault();const f=fruits.find(x=>x.id===document.getElementById('fruitSelect').value);if(!f)return;f.price=Number(document.getElementById('newPrice').value);f.stock=document.getElementById('newStock').value;set('fruits',fruits);renderFruits();renderCart();toast('Đã cập nhật bảng giá')});
+document.getElementById('reviewForm').addEventListener('submit',e=>{e.preventDefault();reviews.unshift({name:document.getElementById('reviewName').value.trim(),rating:Number(document.getElementById('rating').value),text:document.getElementById('reviewText').value.trim(),date:new Date().toLocaleDateString('vi-VN')});set('reviews',reviews);e.target.reset();renderReviews();toast('Cảm ơn bạn đã đánh giá!')});
+function renderReviews(){document.getElementById('reviewList').innerHTML=reviews.length?reviews.map(r=>`<div class="review"><div class="row"><b>${r.name}</b><span class="stars">${'★'.repeat(r.rating)}${'☆'.repeat(5-r.rating)}</span></div><p class="muted" style="margin:6px 0">${r.text}</p><small class="muted">${r.date}</small></div>`).join(''):'<div class="empty">Chưa có đánh giá. Hãy là người đầu tiên!</div>'}
+renderFruits();renderCart();renderOrders();renderAdminOrders();renderReviews();
+</script></body></html>
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fruit Zone Shop</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>🍈 FRUIT <span>ZONE</span></h2>
+  <nav>
+    <a href="#shop">Cửa hàng</a>
+    <a href="#wallet">Ví của tôi</a>
+    <a href="#history">Lịch sử</a>
+    <a href="#admin">Quản trị</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>WELCOME TO FRUIT ZONE</h1>
+  <p>Blox Fruits Trading Shop</p>
+  <a href="#shop" class="btn">MUA NGAY</a>
+</section>
+
+<section id="login" class="panel">
+  <h2>Đăng nhập</h2>
+  <button class="btn" onclick="loginDemo()">
+    Đăng nhập Google (Demo)
+  </button>
+  <p id="user">Chưa đăng nhập</p>
+</section>
+
+<section id="shop">
+  <h2>🍏 Bảng giá trái cây</h2>
+  <div id="products" class="grid"></div>
+</section>
+
+<section class="panel" id="cart">
+  <h2>🛒 Giỏ hàng</h2>
+  <div id="cartItems"></div>
+  <h3 id="total">Tổng: 0đ</h3>
+  <button class="btn" onclick="checkout()">ĐẶT HÀNG</button>
+</section>
+
+<section id="wallet" class="panel">
+  <h2>💰 Ví Fruit Zone</h2>
+  <h1 id="balance">0đ</h1>
+
+  <h3>Nạp ví QR (Demo)</h3>
+  <div id="qr">QR DEMO ONLY</div>
+  <input id="qrAmount" type="number"
+         placeholder="Số tiền muốn nạp">
+  <button class="btn" onclick="requestTopup('QR')">
+    Tạo yêu cầu nạp QR
+  </button>
+
+  <h3>Nạp thẻ (Demo)</h3>
+  <select id="cardValue">
+    <option value="10000">10.000đ</option>
+    <option value="20000">20.000đ</option>
+    <option value="50000">50.000đ</option>
+    <option value="100000">100.000đ</option>
+  </select>
+  <button class="btn" onclick="requestTopup('CARD')">
+    Gửi yêu cầu nạp thẻ
+  </button>
+
+  <h3>Chuyển số dư ảo</h3>
+  <input id="receiver" placeholder="Tên người nhận">
+  <input id="transferAmount" type="number"
+         placeholder="Số tiền">
+  <button class="btn" onclick="transfer()">
+    CHUYỂN TIỀN
+  </button>
+</section>
+
+<section id="history" class="panel">
+  <h2>📜 Lịch sử giao dịch</h2>
+  <div id="transactions"></div>
+  <h2>📦 Lịch sử đơn hàng</h2>
+  <div id="orders"></div>
+</section>
+
+<section id="admin" class="panel">
+  <h2>⚙️ QUẢN TRỊ SHOP</h2>
+  <input id="adminPassword" type="password"
+         placeholder="Mật khẩu quản trị">
+  <button class="btn" onclick="adminLogin()">
+    ĐĂNG NHẬP ADMIN
+  </button>
+
+  <div id="adminPanel" hidden>
+    <h3>Danh sách đơn hàng</h3>
+    <div id="adminOrders"></div>
+
+    <h3>Yêu cầu nạp tiền</h3>
+    <div id="requests"></div>
+  </div>
+</section>
+
+<footer>
+  FRUIT ZONE © 2026
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
